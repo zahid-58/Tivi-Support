@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tivi.coast" media-type="live" tvg-logo="https://zahid-58.github.io/Tivi-Support/demo/coastline.jpg" group-title="Sample TV",Coastline
+https://zahid-58.github.io/Tivi-Support/demo/live/coast.m3u8
+#EXTINF:48 media-type="movie" tvg-logo="https://zahid-58.github.io/Tivi-Support/demo/solar-drift.jpg" group-title="Short Films",Solar Drift
+https://zahid-58.github.io/Tivi-Support/demo/solar-drift.mp4
+#EXTINF:36 media-type="series" tvg-logo="https://zahid-58.github.io/Tivi-Support/demo/blue-hour-1.jpg" group-title="Series",Blue Hour S01E01
+https://zahid-58.github.io/Tivi-Support/demo/blue-hour-1.mp4
+#EXTINF:36 media-type="series" tvg-logo="https://zahid-58.github.io/Tivi-Support/demo/blue-hour-2.jpg" group-title="Series",Blue Hour S01E02
+https://zahid-58.github.io/Tivi-Support/demo/blue-hour-2.mp4
